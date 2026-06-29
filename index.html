@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <title>Abdul Muthalief &amp; Ashika | Wedding Invitation</title>
+  <meta name="description" content="We joyfully invite you to celebrate the Nikah ceremony of Abdul Muthalief and Ashika on 05 July 2026 at PAS Mahal, Karaikal." />
+  <meta name="keywords" content="wedding invitation, nikah, Abdul Muthalief, Ashika, PAS Mahal, Karaikal" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#D4AF37" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Abdul Muthalief & Ashika | Wedding Invitation" />
+  <meta property="og:description" content="Join us for the Nikah ceremony on 05 July 2026 at PAS Mahal, Karaikal." />
+  <meta property="og:image" content="assets/images/og-image.jpg" />
+  <meta property="og:url" content="" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Abdul Muthalief & Ashika | Wedding Invitation" />
+  <meta name="twitter:description" content="Join us for the Nikah ceremony on 05 July 2026 at PAS Mahal, Karaikal." />
+  <meta name="twitter:image" content="assets/images/og-image.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/favicon/manifest.json" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="M & A Wedding" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Poppins:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Config (load before scripts) -->
+  <script src="config.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO / OPENING SCREEN
+  ══════════════════════════════════════════════════════ -->
+  <section id="hero" class="hero" role="banner" aria-label="Wedding opening screen">
+
+    <!-- Islamic Geometric Background Pattern -->
+    <div class="hero-pattern" aria-hidden="true"></div>
+
+    <!-- Gold Particle Canvas -->
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+    <!-- Soft Glow Overlay -->
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="hero-content">
+
+      <!-- Bismillah -->
+      <div class="bismillah" aria-label="In the Name of Allah">
+        <p class="bismillah-arabic" lang="ar">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+        <p class="bismillah-english">In the Name of Allah,<br />The Most Gracious, The Most Merciful</p>
+      </div>
+
+      <!-- Animated Monogram -->
+      <div class="monogram-container" aria-label="Monogram M and A">
+        <svg
+class="monogram-svg"
+viewBox="0 0 400 400"
+xmlns="http://www.w3.org/2000/svg"
+role="img"
+aria-label="Wedding Monogram">
+
+<defs>
+
+<!-- Premium Metallic Gold -->
+
+<linearGradient id="goldMetal"
+x1="0%"
+y1="0%"
+x2="100%"
+y2="100%">
+
+<stop offset="0%" stop-color="#FFF6C9"/>
+
+<stop offset="18%" stop-color="#FFE98A"/>
+
+<stop offset="40%" stop-color="#D4AF37"/>
+
+<stop offset="65%" stop-color="#9E7712"/>
+
+<stop offset="100%" stop-color="#FFF4BE"/>
+
+</linearGradient>
+
+<!-- Gold Highlight -->
+
+<linearGradient id="goldLight"
+x1="0%"
+y1="0%"
+x2="0%"
+y2="100%">
+
+<stop offset="0%" stop-color="#FFFCEC"/>
+
+<stop offset="100%" stop-color="#D4AF37"/>
+
+</linearGradient>
+
+<!-- Premium Glow -->
+
+<filter id="goldGlow"
+x="-30%"
+y="-30%"
+width="160%"
+height="160%">
+
+<feDropShadow
+dx="0"
+dy="0"
+stdDeviation="3"
+flood-color="#D4AF37"
+flood-opacity=".45"/>
+
+</filter>
+
+<!-- Soft Shadow -->
+
+<filter id="shadow">
+
+<feDropShadow
+dx="0"
+dy="6"
+stdDeviation="10"
+flood-opacity=".22"/>
+
+</filter>
+
+</defs>
+
+<!-- OUTER RING -->
+
+<circle
+cx="200"
+cy="200"
+r="170"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="2"
+opacity=".55"/>
+
+<!-- MIDDLE RING -->
+
+<circle
+cx="200"
+cy="200"
+r="156"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="1"
+opacity=".35"/>
+
+<!-- INNER RING -->
+
+<circle
+cx="200"
+cy="200"
+r="140"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="1.6"
+opacity=".55"/>
+
+<!-- TOP STAR -->
+
+<circle
+cx="200"
+cy="28"
+r="4"
+fill="url(#goldMetal)"/>
+
+<!-- RIGHT STAR -->
+
+<circle
+cx="372"
+cy="200"
+r="4"
+fill="url(#goldMetal)"/>
+
+<!-- LEFT STAR -->
+
+<circle
+cx="28"
+cy="200"
+r="4"
+fill="url(#goldMetal)"/>
+
+<!-- BOTTOM STAR -->
+
+<circle
+cx="200"
+cy="372"
+r="4"
+fill="url(#goldMetal)"/>
+
+<!-- TOP FLOURISH -->
+
+<path
+d="M155 65
+C170 50 185 50 200 65
+C215 50 230 50 245 65"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="1.2"
+stroke-linecap="round"
+opacity=".75"/>
+
+<!-- BOTTOM FLOURISH -->
+
+<path
+d="M155 335
+C170 350 185 350 200 335
+C215 350 230 350 245 335"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="1.2"
+stroke-linecap="round"
+opacity=".75"/>
+
+<!-- LEFT LETTER -->
+
+<text
+x="118"
+y="228"
+font-family="Cinzel"
+font-size="108"
+font-weight="700"
+fill="url(#goldMetal)"
+filter="url(#goldGlow)"
+letter-spacing="2">
+
+M
+
+</text>
+
+<!-- AMPERSAND -->
+
+<text
+x="200"
+y="183"
+text-anchor="middle"
+font-family="Cormorant Garamond"
+font-size="42"
+font-style="italic"
+font-weight="500"
+fill="url(#goldLight)"
+opacity=".95">
+
+&amp;
+
+</text>
+
+<!-- RIGHT LETTER -->
+
+<text
+x="222"
+y="228"
+font-family="Cinzel"
+font-size="108"
+font-weight="700"
+fill="url(#goldMetal)"
+filter="url(#goldGlow)"
+letter-spacing="2">
+
+A
+
+</text>
+
+<!-- SMALL GOLD DOTS -->
+
+<circle cx="170" cy="205" r="2" fill="url(#goldMetal)" opacity=".65"/>
+<circle cx="230" cy="205" r="2" fill="url(#goldMetal)" opacity=".65"/>
+
+<!-- SIDE FLOURISH LEFT -->
+
+<path
+d="M78 200
+C95 190 105 185 120 190"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="1"
+opacity=".45"/>
+
+<!-- SIDE FLOURISH RIGHT -->
+
+<path
+d="M322 200
+C305 190 295 185 280 190"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="1"
+opacity=".45"/>
+<!-- DATE -->
+
+<text
+x="200"
+y="275"
+text-anchor="middle"
+font-family="Cinzel"
+font-size="12"
+letter-spacing="6"
+fill="url(#goldMetal)"
+opacity=".9">
+
+05 • JULY • 2026
+
+</text>
+
+<!-- LOWER ORNAMENT -->
+
+<path
+d="M165 292
+C180 300 190 304 200 300
+C210 304 220 300 235 292"
+fill="none"
+stroke="url(#goldMetal)"
+stroke-width="1.2"
+stroke-linecap="round"
+opacity=".7"/>
+
+<!-- FOUR SPARKLES -->
+
+<g fill="url(#goldLight)">
+
+<circle cx="95" cy="105" r="2">
+<animate
+attributeName="opacity"
+values="0.2;1;0.2"
+dur="2s"
+repeatCount="indefinite"/>
+</circle>
+
+<circle cx="305" cy="105" r="2">
+<animate
+attributeName="opacity"
+values="1;0.2;1"
+dur="2.5s"
+repeatCount="indefinite"/>
+</circle>
+
+<circle cx="120" cy="305" r="2">
+<animate
+attributeName="opacity"
+values="0.2;1;0.2"
+dur="3s"
+repeatCount="indefinite"/>
+</circle>
+
+<circle cx="280" cy="305" r="2">
+<animate
+attributeName="opacity"
+values="1;0.2;1"
+dur="2.8s"
+repeatCount="indefinite"/>
+</circle>
+
+</g>
+
+<!-- SHIMMER -->
+
+<rect
+x="-220"
+y="0"
+width="70"
+height="400"
+fill="white"
+opacity=".10"
+transform="rotate(-20 200 200)">
+
+<animate
+attributeName="x"
+from="-220"
+to="620"
+dur="4.5s"
+repeatCount="indefinite"/>
+
+</rect>
+
+</svg>
+      </div>
+
+      <!-- Tap to Open Button -->
+      <button class="tap-to-open" id="tapToOpen" aria-label="Open wedding invitation">
+        <span class="tap-icon" aria-hidden="true">✦</span>
+        <span>Tap To Open</span>
+        <span class="tap-icon" aria-hidden="true">✦</span>
+      </button>
+
+    </div>
+
+    <!-- Scroll down hint (shown after open) -->
+    <div class="scroll-indicator" id="scrollIndicator" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <div class="scroll-dot"></div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       MAIN INVITATION CONTENT (hidden initially)
+  ══════════════════════════════════════════════════════ -->
+  <main id="mainContent" class="main-content" role="main" aria-label="Wedding invitation content">
+
+    <!-- ── INVITATION SECTION ── -->
+    <section id="invitation" class="section invitation-section" aria-label="Wedding invitation">
+      <div class="section-inner">
+
+        <div class="invite-header reveal">
+          <span class="section-ornament" aria-hidden="true">❧</span>
+          <p class="invite-label">Nikah Ceremony</p>
+        </div>
+
+        <div class="couple-names reveal">
+          <h1 class="groom-name">Abdul Muthalief</h1>
+          <div class="names-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-amp">&amp;</span>
+            <span class="divider-line"></span>
+          </div>
+          <h1 class="bride-name">Ashika</h1>
+        </div>
+
+        <!-- Quran Verse -->
+        <blockquote class="quran-verse reveal" aria-label="Quranic verse">
+          <p class="verse-arabic" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا</p>
+          <p class="verse-translation">"And among His signs is that He created for you spouses from among yourselves so that you may find tranquility in them, and He placed between you affection and mercy."</p>
+          <footer class="verse-reference"><cite>— Qur'an 30:21</cite></footer>
+        </blockquote>
+
+        <!-- Invitation Message -->
+        <div class="invite-message reveal">
+          <p>With hearts full of gratitude to Allah (SWT), we joyfully invite you to witness and celebrate the blessed union of our beloved</p>
+          <p class="invite-names-inline"><strong>Abdul Muthalief</strong> and <strong>Ashika</strong>.</p>
+          <p>Your presence, prayers, and blessings will make this sacred occasion truly complete. We humbly request you to join us and share in our happiness as we begin this new journey together, inshallah.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── SCRATCH CARD SECTION ── -->
+    <section id="scratch" class="section scratch-section" aria-label="Scratch to reveal wedding date">
+      <div class="section-inner">
+        <div class="scratch-header reveal">
+          <span class="section-ornament" aria-hidden="true">✦</span>
+          <h2 class="section-title">A Special Surprise</h2>
+          <p class="section-subtitle">Scratch to reveal the wedding date</p>
+        </div>
+
+        <div class="scratch-card-wrapper reveal">
+          <div class="scratch-card-container">
+            <canvas id="scratchCanvas" width="320" height="220" aria-label="Scratch card - scratch to reveal wedding date" role="img" tabindex="0"></canvas>
+            <!-- Hidden content revealed under scratch -->
+            <div class="scratch-reveal" id="scratchReveal" aria-live="polite">
+              <div class="reveal-content">
+                <p class="reveal-label">Nikah Ceremony</p>
+                <p class="reveal-day">Sunday</p>
+                <p class="reveal-date">05 July 2026</p>
+                <p class="reveal-time">11:00 AM</p>
+                <p class="reveal-venue">PAS Mahal, Karaikal</p>
+              </div>
+            </div>
+          </div>
+          <p class="scratch-hint" aria-hidden="true">☝ Use your finger or mouse to scratch</p>
+        </div>
+
+        <!-- Petal burst container -->
+        <div class="petals-container" id="petalsContainer" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ── COUNTDOWN SECTION ── -->
+    <section id="countdown" class="section countdown-section" aria-label="Wedding countdown timer">
+      <div class="section-inner">
+        <div class="countdown-header reveal">
+          <span class="section-ornament" aria-hidden="true">❧</span>
+          <h2 class="section-title">Counting Down</h2>
+          <p class="section-subtitle">To Our Blessed Day</p>
+        </div>
+
+        <div class="countdown-grid reveal" role="timer" aria-label="Countdown to wedding">
+          <div class="countdown-item">
+            <div class="countdown-number" id="cdDays">00</div>
+            <div class="countdown-label">Days</div>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="cdHours">00</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="cdMinutes">00</div>
+            <div class="countdown-label">Minutes</div>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="cdSeconds">00</div>
+            <div class="countdown-label">Seconds</div>
+          </div>
+        </div>
+
+        <div class="countdown-date reveal">
+          <p>Sunday, 05 July 2026 · 11:00 AM</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── COUPLE SECTION ── -->
+    <section id="couple" class="section couple-section" aria-label="Bride and Groom">
+      <div class="section-inner">
+        <div class="couple-header reveal">
+          <span class="section-ornament" aria-hidden="true">✦</span>
+          <h2 class="section-title">Two Hearts, One Journey</h2>
+        </div>
+
+        <div class="couple-illustrations reveal">
+          <!-- Groom Illustration (SVG) -->
+          <div class="figure-wrapper groom-wrapper">
+            <div class="figure-label">Groom</div>
+            <svg class="figure-svg" viewBox="0 0 200 360" xmlns="http://www.w3.org/2000/svg" aria-label="Groom silhouette in sherwani" role="img">
+              <defs>
+               <linearGradient id="groomGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#FFF4B8"/>
+  <stop offset="20%" stop-color="#F5D76E"/>
+  <stop offset="50%" stop-color="#D4AF37"/>
+  <stop offset="80%" stop-color="#B8860B"/>
+  <stop offset="100%" stop-color="#FFF2A0"/>
+</linearGradient>
+                <linearGradient id="groomBodyGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+                  <stop offset="0%" stop-color="#2C2C2C"/>
+                  <stop offset="100%" stop-color="#1a1a1a"/>
+                </linearGradient>
+                <linearGradient id="groomSherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#8A1538"/>
+  <stop offset="35%" stop-color="#7A102F"/>
+  <stop offset="70%" stop-color="#661028"/>
+  <stop offset="100%" stop-color="#4A0C1D"/>
+</linearGradient>
+              </defs>
+
+              <!-- Head (faceless smooth) -->
+              <ellipse cx="100" cy="60" rx="38" ry="42" fill="#F5DEB3" />
+
+              <!-- Neck -->
+              <rect x="88" y="96" width="24" height="16" rx="4" fill="#F5DEB3"/>
+
+              <!-- Sherwani Body -->
+              <path d="M 50,112 Q 45,140 42,200 L 40,280 L 160,280 L 158,200 Q 155,140 150,112 Q 130,104 100,102 Q 70,104 50,112 Z" fill="url(#groomSherGrad)" />
+
+              <!-- Sherwani collar detail -->
+              <path d="M 82,112 L 100,135 L 118,112 L 100,108 Z" fill="#2a2010" opacity="0.8"/>
+
+              <!-- Gold collar trim -->
+              <path d="M 80,110 L 100,134 L 120,110" fill="none" stroke="url(#groomGrad)" stroke-width="2.5"/>
+
+              <!-- Sherwani gold border left -->
+              <path d="M 50,112 Q 47,150 45,200 L 43,280" fill="none" stroke="url(#groomGrad)" stroke-width="2" opacity="0.7"/>
+              <!-- Sherwani gold border right -->
+              <path d="M 150,112 Q 153,150 155,200 L 157,280" fill="none" stroke="url(#groomGrad)" stroke-width="2" opacity="0.7"/>
+
+              <!-- Sherwani button row -->
+              <circle cx="100" cy="148" r="2.5" fill="url(#groomGrad)"/>
+              <circle cx="100" cy="165" r="2.5" fill="url(#groomGrad)"/>
+              <circle cx="100" cy="182" r="2.5" fill="url(#groomGrad)"/>
+              <circle cx="100" cy="199" r="2.5" fill="url(#groomGrad)"/>
+              <circle cx="100" cy="216" r="2.5" fill="url(#groomGrad)"/>
+
+              <!-- Arms -->
+              <path d="M 50,115 Q 25,145 22,190 Q 30,195 36,190 Q 38,152 55,128" fill="#3A3020"/>
+              <path d="M 150,115 Q 175,145 178,190 Q 170,195 164,190 Q 162,152 145,128" fill="#3A3020"/>
+
+              <!-- Gold cuff trim left -->
+              <path d="M 22,186 Q 30,193 38,188" fill="none" stroke="url(#groomGrad)" stroke-width="2"/>
+              <!-- Gold cuff trim right -->
+              <path d="M 178,186 Q 170,193 162,188" fill="none" stroke="url(#groomGrad)" stroke-width="2"/>
+
+              <!-- Hands -->
+              <ellipse cx="24" cy="195" rx="9" ry="12" fill="#F0C890" transform="rotate(-10,24,195)"/>
+              <ellipse cx="176" cy="195" rx="9" ry="12" fill="#F0C890" transform="rotate(10,176,195)"/>
+
+              <!-- Cream Sherwani Pant -->
+<path d="M 40,278 L 38,355 L 82,355 L 100,295 L 118,355 L 162,355 L 160,278 Z"
+fill="#F5EAD6"/>
+              <!-- Gold trouser line -->
+             <line x1="82" y1="355" x2="65" y2="278" stroke="#D6C4A5" stroke-width="1.5" opacity="0.7"/>
+<line x1="118" y1="355" x2="135" y2="278" stroke="#D6C4A5" stroke-width="1.5" opacity="0.7"/>
+              <!-- Shoes -->
+              <ellipse cx="60" cy="356" rx="22" ry="8" fill="#1a1208"/>
+              <ellipse cx="140" cy="356" rx="22" ry="8" fill="#1a1208"/>
+
+              <!-- Turban / Taqiyah (koofi cap) -->
+              <ellipse cx="100" cy="28" rx="40" ry="14" fill="#2a2010"/>
+              <rect x="60" y="18" width="80" height="15" rx="5" fill="#2a2010"/>
+              <!-- Gold trim on cap -->
+              <path d="M 60,18 Q 100,12 140,18" fill="none" stroke="url(#groomGrad)" stroke-width="2"/>
+              <line x1="60" y1="33" x2="140" y2="33" stroke="url(#groomGrad)" stroke-width="1.5" opacity="0.6"/>
+            </svg>
+            <p class="figure-name">Abdul Muthalief</p>
+          </div>
+
+          <!-- Central ornament -->
+          <div class="couple-center-ornament" aria-hidden="true">
+            <svg viewBox="0 0 80 200" xmlns="http://www.w3.org/2000/svg" width="80">
+              <defs>
+                <linearGradient id="ornGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F5E17A"/>
+                  <stop offset="100%" stop-color="#D4AF37"/>
+                </linearGradient>
+              </defs>
+              <line x1="40" y1="0" x2="40" y2="80" stroke="url(#ornGrad)" stroke-width="1" opacity="0.6"/>
+              <text x="40" y="110" text-anchor="middle" font-family="Cormorant Garamond" font-size="36" fill="url(#ornGrad)" font-style="italic">&amp;</text>
+              <line x1="40" y1="125" x2="40" y2="200" stroke="url(#ornGrad)" stroke-width="1" opacity="0.6"/>
+              <circle cx="40" cy="80" r="3" fill="url(#ornGrad)"/>
+              <circle cx="40" cy="125" r="3" fill="url(#ornGrad)"/>
+            </svg>
+          </div>
+
+          <!-- Bride Illustration (SVG) -->
+          <div class="figure-wrapper bride-wrapper">
+            <div class="figure-label">Bride</div>
+            <svg class="figure-svg" viewBox="0 0 200 360" xmlns="http://www.w3.org/2000/svg" aria-label="Bride silhouette in modest bridal attire" role="img">
+              <defs>
+                <linearGradient id="brideGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F5E17A"/>
+                  <stop offset="100%" stop-color="#D4AF37"/>
+                </linearGradient>
+                <linearGradient id="brideGownGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FEFCF0"/>
+                  <stop offset="60%" stop-color="#FFF8E0"/>
+                  <stop offset="100%" stop-color="#F5E8BC"/>
+                </linearGradient>
+                <radialGradient id="veilGrad" cx="50%" cy="10%" r="90%">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+                  <stop offset="100%" stop-color="#FFF0C0" stop-opacity="0.4"/>
+                </radialGradient>
+              </defs>
+
+              <!-- Veil (behind head) -->
+              <path d="M 50,45 Q 30,80 25,160 Q 60,190 100,192 Q 140,190 175,160 Q 170,80 150,45 Q 125,30 100,28 Q 75,30 50,45 Z" fill="url(#veilGrad)" opacity="0.85"/>
+
+              <!-- Head (faceless smooth) -->
+              <ellipse cx="100" cy="68" rx="34" ry="36" fill="#F5DEB3"/>
+
+              <!-- Hijab wrapping -->
+              <path d="M 64,55 Q 55,70 55,95 Q 70,108 100,110 Q 130,108 145,95 Q 145,70 136,55 Q 118,38 100,38 Q 82,38 64,55 Z" fill="#FFF8E8"/>
+              <!-- Hijab drape over shoulders -->
+              <path d="M 55,95 Q 35,115 30,160 Q 55,175 100,178 Q 145,175 170,160 Q 165,115 145,95 Q 130,108 100,110 Q 70,108 55,95 Z" fill="#FFF8E8" opacity="0.95"/>
+              <!-- Gold hijab border -->
+              <path d="M 64,55 Q 82,38 100,38 Q 118,38 136,55" fill="none" stroke="url(#brideGrad)" stroke-width="1.5" opacity="0.7"/>
+              <path d="M 55,95 Q 35,115 30,162" fill="none" stroke="url(#brideGrad)" stroke-width="1" opacity="0.5"/>
+              <path d="M 145,95 Q 165,115 170,162" fill="none" stroke="url(#brideGrad)" stroke-width="1" opacity="0.5"/>
+
+              <!-- Bridal Gown -->
+              <path d="M 35,160 Q 30,220 25,300 Q 30,340 100,345 Q 170,340 175,300 Q 170,220 165,160 Z" fill="url(#brideGownGrad)"/>
+
+              <!-- Gown gold border -->
+              <path d="M 35,160 Q 30,220 25,300 Q 30,340 100,345" fill="none" stroke="url(#brideGrad)" stroke-width="2" opacity="0.6"/>
+              <path d="M 165,160 Q 170,220 175,300 Q 170,340 100,345" fill="none" stroke="url(#brideGrad)" stroke-width="2" opacity="0.6"/>
+
+              <!-- Gown embroidery detail at chest -->
+              <path d="M 75,125 Q 100,118 125,125 Q 115,140 100,143 Q 85,140 75,125 Z" fill="url(#brideGrad)" opacity="0.25"/>
+              <circle cx="100" cy="133" r="3" fill="url(#brideGrad)" opacity="0.5"/>
+
+              <!-- Gown fold lines -->
+              <path d="M 50,200 Q 45,260 40,320" fill="none" stroke="url(#brideGrad)" stroke-width="0.8" opacity="0.3"/>
+              <path d="M 80,195 Q 75,255 70,330" fill="none" stroke="url(#brideGrad)" stroke-width="0.8" opacity="0.3"/>
+              <path d="M 120,195 Q 125,255 130,330" fill="none" stroke="url(#brideGrad)" stroke-width="0.8" opacity="0.3"/>
+              <path d="M 150,200 Q 155,260 160,320" fill="none" stroke="url(#brideGrad)" stroke-width="0.8" opacity="0.3"/>
+
+              <!-- Arms (sleeved, modest) -->
+              <path d="M 35,162 Q 18,195 20,240 Q 28,244 35,240 Q 36,200 48,172" fill="#FFF8E8"/>
+              <path d="M 165,162 Q 182,195 180,240 Q 172,244 165,240 Q 164,200 152,172" fill="#FFF8E8"/>
+              <!-- Gold sleeve trim -->
+              <path d="M 20,236 Q 28,243 36,238" fill="none" stroke="url(#brideGrad)" stroke-width="1.5"/>
+              <path d="M 180,236 Q 172,243 164,238" fill="none" stroke="url(#brideGrad)" stroke-width="1.5"/>
+
+              <!-- Hands with henna -->
+              <ellipse cx="21" cy="247" rx="9" ry="11" fill="#F0C890" transform="rotate(-10,21,247)"/>
+              <ellipse cx="179" cy="247" rx="9" ry="11" fill="#F0C890" transform="rotate(10,179,247)"/>
+              <!-- Henna dot pattern -->
+              <circle cx="21" cy="244" r="1.5" fill="#8B4513" opacity="0.6"/>
+              <circle cx="179" cy="244" r="1.5" fill="#8B4513" opacity="0.6"/>
+
+              <!-- Bouquet suggestion (holding flowers) -->
+              <ellipse cx="100" cy="175" rx="18" ry="12" fill="#FAEBD7" opacity="0.7"/>
+              <circle cx="93" cy="170" r="5" fill="#F8F0DC" opacity="0.9"/>
+              <circle cx="100" cy="167" r="5" fill="#FDEBD0" opacity="0.9"/>
+              <circle cx="107" cy="170" r="5" fill="#F8F0DC" opacity="0.9"/>
+              <circle cx="96" cy="175" r="4" fill="#FFF0D0" opacity="0.9"/>
+              <circle cx="104" cy="175" r="4" fill="#FDEBD0" opacity="0.9"/>
+              <!-- Bouquet gold accent -->
+              <path d="M 85,180 Q 100,185 115,180" fill="none" stroke="url(#brideGrad)" stroke-width="1.5" opacity="0.6"/>
+
+              <!-- Pearl necklace -->
+              <path d="M 72,115 Q 100,122 128,115" fill="none" stroke="#FFFEF5" stroke-width="2" stroke-dasharray="3,2" opacity="0.8"/>
+            </svg>
+            <p class="figure-name">Ashika</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── GALLERY SECTION ── -->
+    <section id="gallery" class="section gallery-section" aria-label="Wedding gallery">
+      <div class="section-inner">
+        <div class="gallery-header reveal">
+          <span class="section-ornament" aria-hidden="true">❧</span>
+          <h2 class="section-title">Moments of Joy</h2>
+          <p class="section-subtitle">A glimpse of our journey</p>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid" role="list">
+          <!-- Gallery items injected by JS -->
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">✕</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+        <div class="lightbox-img-wrap">
+          <img src="" alt="" id="lightboxImg" loading="lazy" />
+        </div>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- ── VENUE SECTION ── -->
+    <section id="venue" class="section venue-section" aria-label="Wedding venue">
+      <div class="section-inner">
+        <div class="venue-header reveal">
+          <span class="section-ornament" aria-hidden="true">✦</span>
+          <h2 class="section-title">The Venue</h2>
+        </div>
+
+        <div class="venue-card reveal">
+          <div class="venue-icon" aria-hidden="true">
+            <svg viewBox="0 0 60 80" xmlns="http://www.w3.org/2000/svg" width="60">
+              <defs>
+                <linearGradient id="venueIconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F5E17A"/>
+                  <stop offset="100%" stop-color="#D4AF37"/>
+                </linearGradient>
+              </defs>
+              <!-- Islamic arch building -->
+              <rect x="5" y="40" width="50" height="38" rx="2" fill="url(#venueIconGrad)" opacity="0.2" stroke="url(#venueIconGrad)" stroke-width="1.5"/>
+              <path d="M 10,40 Q 10,10 30,10 Q 50,10 50,40 Z" fill="url(#venueIconGrad)" opacity="0.3" stroke="url(#venueIconGrad)" stroke-width="1.5"/>
+              <!-- Door -->
+              <path d="M 20,78 L 20,58 Q 20,50 30,50 Q 40,50 40,58 L 40,78 Z" fill="url(#venueIconGrad)" opacity="0.4"/>
+              <!-- Windows -->
+              <rect x="10" y="48" width="8" height="10" rx="4" fill="url(#venueIconGrad)" opacity="0.6"/>
+              <rect x="42" y="48" width="8" height="10" rx="4" fill="url(#venueIconGrad)" opacity="0.6"/>
+              <!-- Crescent on top -->
+              <path d="M 28,6 Q 32,2 36,6 Q 31,4 28,6 Z" fill="url(#venueIconGrad)"/>
+              <circle cx="35" cy="5" r="1.5" fill="url(#venueIconGrad)"/>
+            </svg>
+          </div>
+
+          <div class="venue-details">
+            <h3 class="venue-name">PAS Mahal</h3>
+            <p class="venue-city">Karaikal, Tamil Nadu</p>
+            <div class="venue-date-time">
+              <span>Sunday, 05 July 2026</span>
+              <span class="venue-dot" aria-hidden="true">·</span>
+              <span>11:00 AM</span>
+            </div>
+          </div>
+
+          <a href="https://share.google/o4yZO5fHzhT0lcml2"
+             class="venue-map-btn"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="View PAS Mahal on Google Maps">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+            View on Google Maps
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── CLOSING / DUA SECTION ── -->
+    <section id="closing" class="section closing-section" aria-label="Closing blessing">
+      <div class="section-inner">
+        <div class="closing-ornament reveal" aria-hidden="true">
+          <svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg" width="200">
+            <defs>
+              <linearGradient id="closingOrnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="transparent"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="transparent"/>
+              </linearGradient>
+            </defs>
+            <line x1="0" y1="40" x2="200" y2="40" stroke="url(#closingOrnGrad)" stroke-width="1"/>
+            <circle cx="100" cy="40" r="5" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+            <polygon points="100,28 103,37 100,35 97,37" fill="#D4AF37" opacity="0.8"/>
+            <polygon points="100,52 103,43 100,45 97,43" fill="#D4AF37" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <blockquote class="dua-text reveal" lang="ar" dir="rtl" aria-label="Closing Dua">
+          <p>آمِيْن</p>
+        </blockquote>
+
+        <div class="dua-english reveal">
+          <p>May Allah bless this marriage with love,<br />mercy, barakah and happiness.</p>
+          <p class="ameen">Ameen.</p>
+        </div>
+
+        <div class="closing-names reveal">
+          <p>Abdul Muthalief &amp; Ashika</p>
+          <p class="closing-date">05 · 07 · 2026</p>
+        </div>
+
+        <div class="footer-ornament reveal" aria-hidden="true">
+          <svg viewBox="0 0 120 30" xmlns="http://www.w3.org/2000/svg" width="120">
+            <defs>
+              <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="transparent"/>
+                <stop offset="50%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="transparent"/>
+              </linearGradient>
+            </defs>
+            <line x1="0" y1="15" x2="120" y2="15" stroke="url(#footGrad)" stroke-width="0.8" opacity="0.6"/>
+            <circle cx="60" cy="15" r="2" fill="#D4AF37" opacity="0.7"/>
+            <circle cx="40" cy="15" r="1" fill="#D4AF37" opacity="0.5"/>
+            <circle cx="80" cy="15" r="1" fill="#D4AF37" opacity="0.5"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       MAIN SCRIPT
+  ══════════════════════════════════════════════════════ -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>
